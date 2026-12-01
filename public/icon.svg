@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#090a0d"/>
+  <rect x="36" y="36" width="440" height="440" rx="72" fill="#14161d" stroke="#f59e0b" stroke-width="12"/>
+  <path d="M96 368 L190 144 L236 144 L152 368 Z" fill="#ea580c"/>
+  <path d="M220 368 L280 144 L310 144 L264 368 Z" fill="#f8fafc"/>
+  <path d="M294 368 L368 144 L416 144 L350 368 Z" fill="#16a34a"/>
+  <rect x="132" y="232" width="248" height="48" rx="10" fill="#090a0d" stroke="#f59e0b" stroke-width="6"/>
+  <text x="256" y="266" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="30" fill="#f8fafc">NH-48</text>
+</svg>
